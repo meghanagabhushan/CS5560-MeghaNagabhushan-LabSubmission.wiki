@@ -24,9 +24,10 @@ c.	Write a brief report on your submission using Wiki Page <br>
 </h3><img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-1A/Documentation/github-screenshots/c.PNG"><br>
 <h3>4.	Create ZenHub Tool Account. <br>
 a.	Create a board, 3 iterations, at least 5 tasks and show the analytics graph. <br>
-<h4>Board</h4><img src=""><br>
-<h4>iterations</h4><img src=""><br>
-<h4>tasks</h4><img src=""><br>
-<h4>analytics graph</h4><img src=""><br>
+<h4>Board</h4><img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-1A/Documentation/github-screenshots/zen1.PNG"><br>
+<h4>iterations</h4><img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-1A/Documentation/github-screenshots/zen1.PNG"><br>
+<h4>tasks</h4><img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-1A/Documentation/github-screenshots/zen1.PNG"><br>
+<h4>analytics graph</h4><img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-1A/Documentation/github-screenshots/zen2.PNG"><br>
 <h3>b.	Add some useful information about your project from analytics graph to Wiki Page. <br>
+<p>We can see the start date and end date in the burn down chart. This helps us to know the progress made. In the above picture, we can see that there was a steady progress in the work between 3rd and 6th of june<br>
 </h3><br>
