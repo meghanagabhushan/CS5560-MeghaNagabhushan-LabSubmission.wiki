@@ -1,4 +1,4 @@
-<h3><a href="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/tree/master/Lab-Assignment-1A">Source Code</a></h3><br>
+<h3><a href="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/tree/master/Lab-Assignment-1A">Link to Source Code of Assignment 1A</a></h3><br>
 <h3>1.	Create a Scala project <br>
 In IntelliJ using Scala and SBT. Add any library to SBT and use in it in your project.<br>
 <p>A scala word count program was created. <b>Spark dependencies were added in the build.sbt file<b></p><br>
