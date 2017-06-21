@@ -24,7 +24,7 @@ words = linesRDD.map(x -> List(x.split(“ “)))<br>
 <p>The following shows the map reduce function</p><br>
 <img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/mp.PNG"><br>
 <p>The following shows the mapreduce diagram</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/diag1.PNG"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/diag1.jpeg"><br>
 <br><br>
 
 <p>We can see that map() function ends up with an RDD of lists and flatMap() function ends up with an RDD of the elements in those lists</p><br>
