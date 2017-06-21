@@ -1,7 +1,7 @@
 <h3>Generate the
 output (changes or transformations in the data) manually when the 
 following tasks are applied on the input text. Show your output in details.</h3>
-<p>a. Find out the top TF-IDF words for the above input.<br>
+<p><b>a. Find out the top TF-IDF words for the above input.</b><br>
 I am considering stop words aswell.
 So the top Tf-IDF words are <br>
 (park.,0.9162907318741551)
@@ -25,7 +25,7 @@ So the top Tf-IDF words are <br>
 (the,0.22314355131420976)
 (The,0.0)
 </p>
-<p>b.Find out the top TF-IDF words for the lemmatized input<br>
+<p><b>b.Find out the top TF-IDF words for the lemmatized input</b><br>
 I am considering stop words aswell.
 So the top Tf-IDF for lemmatised words are<br>
 (fine,0.9162907318741551)
