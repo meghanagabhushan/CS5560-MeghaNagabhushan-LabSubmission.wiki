@@ -24,7 +24,7 @@ words = linesRDD.map(x -> List(x.split(“ “)))<br>
 <p>The following shows the map reduce function</p><br>
 <img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/mp.PNG"><br>
 <p>The following shows the mapreduce diagram</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/diag1"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/diag1.PNG"><br>
 <br><br>
 
 <p>We can see that map() function ends up with an RDD of lists and flatMap() function ends up with an RDD of the elements in those lists</p><br>
@@ -34,31 +34,31 @@ words = linesRDD.map(x -> List(x.split(“ “)))<br>
 <h3>a.Write a function Fin Java using CoreNLP to extract Lemmatized Words </h3><br>
 <p>Lemmatization is the process of obtaining dictionary word for the given word.</p><br>
 <p>The lemmatized words are then stored in the list.</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/list.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/list.PNG"><br>
 <p>After removing the punctuation from the list, we are storing the words in a file</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/file.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/file.PNG"><br>
 <h3>b.Call the function F from a SparkTransformationfunction</h3><br>
 <p>I am performing spark transformation and action to group by their starting letter.</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/partition.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/partition.PNG"><br>
 <p>Changes made in the sbt file</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/sbt.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/sbt.PNG"><br>
 <p>The output of the mapreduce function</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/output-p1.png"><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/output-p2.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/output-p1.PNG"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/output-p2.PNG"><br>
 <p>You can see in the above output file that provoking has been lemmatized to provoke and assigning has been lemmatized to assign.</p><br>
 <br><br><br>
 
 <h3>Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 1B. Make sure to use at least two Spark Transformations and two Spark Actions.</h3><br>
 <p>Screenshot of the previous question answering system</p><br>
 <p>We are first reading the dataset</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/readFile.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/readFile.PNG"><br>
 <p>We are now creating lists for all the categories of NER. We are writing the person list into the file.</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/listandfile.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/listandfile.PNG"><br>
 <p>We are doing map reduce on this file so that we can use it in our question answering system.We are performing two actions and two transformations.</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/mp.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/mp.PNG"><br>
 <p>Using the map reduce output we can execute the following question</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/qa.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/qa.PNG"><br>
 <p>We are getting the words from the output file generated by the mapreduce function</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/output.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/output.PNG"><br>
 <p>Actions and Transformations Diagram</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/diag2">
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/Q3/diag2.PNG">
