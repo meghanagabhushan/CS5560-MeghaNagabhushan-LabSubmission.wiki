@@ -22,7 +22,7 @@ words = linesRDD.map(x -> List(x.split(“ “)))<br>
 <h3>b. Map Reduce</h3><br>
 <h3>c. Group by Starting Letter (Draw diagram how the spark methods used changes the data similar wordcount diagram as shown below)</h3><br>
 <p>The following shows the map reduce function</p><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/mp.png"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/mp.PNG"><br>
 <p>The following shows the mapreduce diagram</p><br>
 <img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-2/Documentation/diag1"><br>
 <br><br>
