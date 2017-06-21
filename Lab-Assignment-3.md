@@ -68,3 +68,8 @@ So the top Tf-IDF for lemmatised words are<br>
 (in,1.6650077635889111)
 (The,1.5314763709643886)
 (the,1.413693335308005)</p><br>
+<br>
+<h3>Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words</h3><br>
+<p><b>a.Try without NLP</b></p><br>
+<p><b>b.Try with Lemmatization</b></p><br>
+<p><b>c.Try with NGrams</b></p><br>
