@@ -25,10 +25,10 @@ So the top Tf-IDF words are <br>
 (the,0.22314355131420976)
 (The,0.0)
 </p>
-<p>b.Find out the top TF-IDF words for the lemmatized input</p><br>
-<p>I am considering stop words aswell.
-So the top Tf-IDF for lemmatised words are</p><br>
-<p>(fine,0.9162907318741551)
+<p>b.Find out the top TF-IDF words for the lemmatized input<br>
+I am considering stop words aswell.
+So the top Tf-IDF for lemmatised words are<br>
+(fine,0.9162907318741551)
 (park,0.9162907318741551)
 (fat,0.9162907318741551)
 (catch,0.9162907318741551)
@@ -46,4 +46,4 @@ So the top Tf-IDF for lemmatised words are</p><br>
 (dog,0.5108256237659907)
 (in,0.22314355131420976)
 (the,0.0)
-(.,0.0)<br>
+(.,0.0)</p><br>
