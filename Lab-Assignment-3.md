@@ -69,6 +69,26 @@ So the top Tf-IDF for lemmatised words are<br>
 (The,1.5314763709643886)
 (the,1.413693335308005)</p><br>
 <br>
+<h2>Draw Map-Reduce Diagram for the TF-IDF and W2V (similar to Lab2)</h2>
+<h2>TF-IDF mapreduce</h2><br>
+<p>Three MapReduce Jobs<br>
+1. Compute term frequencies (tf)<br>
+Mapper<br>
+• Input: (docid, doc_text)<br>
+• For each term in the document generate term–docid pair:<br>
+emit( (term, docid), 1)<br>
+Reducer<br>
+• Input: (term, docid), 1)<br>
+• Sums counts for word in document<br>
+• Outputs: ((term, docid), tf)<br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/j1.jpg">
+2. Computer document frequencies(df)<br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/j2.jpg">
+3. Compute tf*idf<br></p><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/j3.jpg">
+<h2>W2V mapreduce</h2>
+<img src="">
+
 <h3>Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words</h3><br>
 <h4>We are saving the values in a file using buffered writer</h4><br>
 <img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/saving_values.PNG"><br>
@@ -90,7 +110,31 @@ So the top Tf-IDF for lemmatised words are<br>
 <p>Running W2V on the saved data</p>
 <img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/2c-output.PNG"><br>
 <h5>For the above W2V, we are comparing every tf-idf/lemmatized tf-idf/n-grams with the original dataset. In the below screenshot we can see that every <b>line</b> of the output is compared with the comlete dataset</h5><br>
-<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/line.PNG"><br>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/line.PNG">
+<p>Comparing the output of tf-idf, n-gram binary and word2vector
+<img src=""></p>
+<br>
 <br>
 <h3>Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questionsand answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.</h3><br>
-<p></p><br>
+<p>The answers are stored in a text file.</p>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/qa/answers.PNG">
+<p>Using Tf-idf for the question answering</p><br>
+<p>The tf-idf program was run on the answers file to obtain the top frequency words
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/qa/tf-file.PNG"><br></p>
+<p>The tf-idf values obtained
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/qa/tf-values.PNG"></p><br>
+<p>The tf-idf shows the high frequency words and hence can be used to ask a question like - "What are the important words in the dataset? ". This will be useful for topic discovery
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/qa/important-words.PNG"></p><br>
+<p>Output genearted using tf-idf
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/qa/tf-output.PNG"></p><br><br>
+<p>Generating N-gram words for the Answers
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/qa/ngram-save.PNG"><br></p>
+<h2>You can see in the above screen shot that we have performed binary n-gram to retrieve two words. This will be useful to get complete names like - Hillary Clinton and we will be able to use it in our question answering system</h2>
+<br>
+<p>Doing key word search to obtain answer
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/qa/ngram-read.PNG"></p><br>
+<p>Question answering based on n-gram
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/qa/ngram-output.PNG"></p><br>
+<br>
+<p>Saving word2vector values to use it for question answering
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/2c-output.PNG"></p>
