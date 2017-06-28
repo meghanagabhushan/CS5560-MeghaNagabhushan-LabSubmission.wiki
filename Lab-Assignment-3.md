@@ -1,3 +1,4 @@
+<a href=""><h2>Link to source code</h2></a>
 <h3>Generate the
 output (changes or transformations in the data) manually when the 
 following tasks are applied on the input text. Show your output in details.</h3>
@@ -87,7 +88,7 @@ Reducer<br>
 3. Compute tf*idf<br></p><br>
 <img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/j3.jpg">
 <h2>W2V mapreduce</h2>
-<img src="">
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/w2v.jpg">
 
 <h3>Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words</h3><br>
 <h4>We are saving the values in a file using buffered writer</h4><br>
@@ -112,7 +113,7 @@ Reducer<br>
 <h5>For the above W2V, we are comparing every tf-idf/lemmatized tf-idf/n-grams with the original dataset. In the below screenshot we can see that every <b>line</b> of the output is compared with the comlete dataset</h5><br>
 <img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/line.PNG">
 <p>Comparing the output of tf-idf, n-gram binary and word2vector
-<img src=""></p>
+<img src="https://github.com/meghanagabhushan/CS5560-MeghaNagabhushan-LabSubmission/blob/master/Lab-Assignment-3/Documentation/compare.jpg"></p>
 <br>
 <br>
 <h3>Create a simple question answering system as an extension of the dataset and tasks done in (2). Continuation from Tutorial 2. Question Answering system should be able to enrich the questionsand answers based TF-IDF, W2V and N-Gram approaches. Use the diagram to guide you.</h3><br>
