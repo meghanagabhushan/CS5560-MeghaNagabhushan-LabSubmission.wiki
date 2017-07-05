@@ -35,10 +35,34 @@ Screenshot of the file generated with the results
 <h4>d. Group the Data into LDA in below given pipeline and compare results</h4><br>
 <p>i. Data=>LDA<br>
 Converting data into LDA.
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/lda-output.PNG"><br>
+I am saving the LDA output in the file<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/lda1.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/lda-file1.PNG">
 ii. Data=> NLP =>LDA<br>
+We are performing NLP on the dataset and storing the output in text file and retrieving the values for LDA <b>You can observe that the word immediately has been converted to immediate in the output since we have lemmatised it in NLP</b>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/1d/tflemma-output.PNG">
 iii. Data=>NLP=>StopWord=>LDA<br>
+Lemmatised words from the dataset,
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/1d/lemmaoutput.PNG"><br>
+Using stopword array,<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/1d/stopwords.PNG"><br>
+Using the stopword array to remove unwanted words and performing LDA<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/1d/stopwordLDA.PNG"><br>
+Output after stopword removal and lemmatization,<b>You can observe that words like s,put has been removed from the actual output<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/1d/op.PNG"><br>
 iv. Data=>NLP=>StopWord=>TFIDF=>LDA<br>
+Performing NLP,<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/tflemma-code.PNG">
+Answers.values generated after NLP<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/tflemma-output.PNG">
+Using Answers.values in LDA,<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/1d/running-tflemma.PNG"><br>
+Final LDA output,<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/1d/tflemma-output.PNG">
+<br>
+Comapring the results,
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/diag.jpg"><br>
+</p>
 <br>
 <br>
 <h3>Create a simple question answering system as an extension of the dataset and tasks done in (1).
