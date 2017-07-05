@@ -48,9 +48,19 @@ Continuation from Tutorial 3.</h3><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-open1.PNG"><br>
 As you can see in the screenshot, I am reading out all the Michelle Obama triplets in the output. This helps us to know what was the contribution of Michelle Obama<br>
 Screenshot of the output<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-open2.PNG">
-From the output, we can get interesting facts like, Michelle Obama could help court female vote<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-open2.PNG"><br>
+From the output, we can get interesting facts like, <b>Michelle Obama could help court female vote</b><br>
+</p>
 <h4>b. Use ConceptNet to enhance the semantic meaning of entities</h4><br>
+<p>
+
+</p>
 <h4>c. Use WordNet and LDA to enhance the answers and reformulate or group
 questions</h4><br>
+<p>
+I am using the file generated during the concept net execution with rel = "part of" and end="media"<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-cn1.PNG"><br>
+I am using this to answer questions regarding and its part in the dataset
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-cn2.PNG"><br>
+</p>
 
