@@ -66,5 +66,11 @@ questions</h4><br>
 Finding the similar words to "president" using wordnet
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-wn2.PNG">
 </p>
+<p>
+I am using LDA in question answering system to access the important words in the dataset<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-rda1.PNG">
+Here in the questioning answering system, i am trying all the important topics in the dataset using LDA
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-rda2.PNG">
+</p>
 
 
