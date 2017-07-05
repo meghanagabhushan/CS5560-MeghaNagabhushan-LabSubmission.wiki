@@ -50,17 +50,21 @@ As you can see in the screenshot, I am reading out all the Michelle Obama triple
 Screenshot of the output<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-open2.PNG"><br>
 From the output, we can get interesting facts like, <b>Michelle Obama could help court female vote</b><br>
-</p>
+</p><br>
 <h4>b. Use ConceptNet to enhance the semantic meaning of entities</h4><br>
-<p>
-
-</p>
-<h4>c. Use WordNet and LDA to enhance the answers and reformulate or group
-questions</h4><br>
 <p>
 I am using the file generated during the concept net execution with rel = "part of" and end="media"<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-cn1.PNG"><br>
-I am using this to answer questions regarding and its part in the dataset
+I am using this to answer questions regarding and its part in the dataset and generate semantic meaning
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-cn2.PNG"><br>
+</p><br>
+<h4>c. Use WordNet and LDA to enhance the answers and reformulate or group
+questions</h4><br>
+<p>
+ I am using the saved wordnet output file for our question answering system<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-wn1.PNG"><br>
+Finding the similar words to "president" using wordnet
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-wn2.PNG">
 </p>
+
 
