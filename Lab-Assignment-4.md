@@ -34,4 +34,23 @@ Screenshot of the file generated with the results
 <br>
 <h4>d. Group the Data into LDA in below given pipeline and compare results</h4><br>
 <p>i. Data=>LDA<br>
+Converting data into LDA.
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/lda-output.PNG"><br>
+ii. Data=> NLP =>LDA<br>
+iii. Data=>NLP=>StopWord=>LDA<br>
+iv. Data=>NLP=>StopWord=>TFIDF=>LDA<br>
+<br>
+<br>
+<h3>Create a simple question answering system as an extension of the dataset and tasks done in (1).
+Continuation from Tutorial 3.</h3><br>
+<h4>a. Use OpenIE for triplet extraction</h4><br>
+<p>To use openIE results, I have first formatted the data in order to remove some unnecessary special characters. I am using the formatted data in my question answering system.
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-open1.PNG"><br>
+As you can see in the screenshot, I am reading out all the Michelle Obama triplets in the output. This helps us to know what was the contribution of Michelle Obama<br>
+Screenshot of the output<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-4/Documentation/qa-open2.PNG">
+From the output, we can get interesting facts like, Michelle Obama could help court female vote<br>
+<h4>b. Use ConceptNet to enhance the semantic meaning of entities</h4><br>
+<h4>c. Use WordNet and LDA to enhance the answers and reformulate or group
+questions</h4><br>
 
