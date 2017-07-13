@@ -63,7 +63,7 @@ Output Vectors<br>
 <p>Code for saving vectors. Writing a method without NLP-</p><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb2-code.PNG"><br>
 Output Vectors<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb2-op.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/rf3-op.PNG"><br>
 <b>FV3=>Naive Bayes</b><br>
 <p>Code for saving vectors</p><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb3-code.PNG"><br>
