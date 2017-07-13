@@ -21,8 +21,6 @@ Screenshots of the output vectors<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c1-op1.PNG"><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c1-op2.PNG"><br>
 <h6>2)FV2: Data => NLP => TFIDF => Feature Vector </h6><br>
-<p>Screenshot of code<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c2.PNG"><br>
 I am saving the tf-idf vectors in a file. you can see the generated file on the left hand side.<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c2-code.PNG"><br>
 Screenshots of the output vectors<br>
