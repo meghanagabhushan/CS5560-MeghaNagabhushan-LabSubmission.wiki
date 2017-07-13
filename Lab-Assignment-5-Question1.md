@@ -1,7 +1,7 @@
 <h3>Classification and clustering using my own dataset</h3><br>
 <h5>a. Dataset:Your own dataset</h5><br>
 <p>I am using my own fitness dataset with aerobics, yoga, exercise and gym as my sub datasets.<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/dataset.PNG"></p>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/ds.PNG"></p>
 <h5>b. Conduct  and compare K-Means vs LDA</h5>
 <p>LDA output<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/lda1.PNG"><br>
