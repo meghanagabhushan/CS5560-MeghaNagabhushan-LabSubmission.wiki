@@ -6,7 +6,7 @@
 <p>LDA output<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/lda1.PNG"><br>
 Kmeans output<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/kmeans.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/kmeans1.PNG"><br>
 </p><br>
 You can see that in the LDA output it discovers 20 topics for our fitness dataset like- stress, breadth, digestion, anxiety etc. Similarly, Kmeans is generating k=5 clusters for our fitness dataset. In ext files, 1,5,7,8 and 9 we are talking about all those things that is good for health so it is clustering into class-0 and so on.
 <br>
