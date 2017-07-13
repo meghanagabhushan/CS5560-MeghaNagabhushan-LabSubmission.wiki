@@ -17,8 +17,6 @@ Screenshots of the output vectors<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c1-op1.PNG"><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c1-op2.PNG"><br>
 <b>2)FV2: Data => NLP => TFIDF => Feature Vector </b><br>
-<p>Screenshot of code<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c2.PNG"><br>
 I am saving the tf-idf vectors in a file. you can see the generated file on the left hand side.<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c2-code.PNG"><br>
 Screenshots of the output vectors<br>
@@ -54,9 +52,9 @@ Output Vectors<br>
 <h6>2. Naive Bayes </h6><br>
 <b>FV1=>Naive Bayes</b><br>
 <p>Code for saving vectors. Writing a method without NLP-</p><br>
-<img src="nb1-code.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/tree/master/Lab-Assignment-5/documentation/question-1/nb1-code.PNG"><br>
 Output Vectors<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb1-op.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/rf3-op.PNG"><br>
 <b>FV2=>Naive Bayes</b><br>
 <p>Code for saving vectors. Writing a method without NLP-</p><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb2-code.PNG"><br>
