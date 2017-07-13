@@ -85,3 +85,4 @@ Output Vectors<br>
 Output Vectors<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/dt3-op.PNG"><br>
 <br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/table.PNG"><br>
