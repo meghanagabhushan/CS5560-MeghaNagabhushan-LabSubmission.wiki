@@ -52,9 +52,9 @@ Output Vectors<br>
 <h6>2. Naive Bayes </h6><br>
 <b>FV1=>Naive Bayes</b><br>
 <p>Code for saving vectors. Writing a method without NLP-</p><br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/tree/master/Lab-Assignment-5/documentation/question-1/nb1-code.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb1-code.PNG"><br>
 Output Vectors<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/rf3-op.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb1-op.PNG"><br>
 <b>FV2=>Naive Bayes</b><br>
 <p>Code for saving vectors. Writing a method without NLP-</p><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb2-code.PNG"><br>
@@ -62,7 +62,7 @@ Output Vectors<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb2-op.PNG"><br>
 <b>FV3=>Naive Bayes</b><br>
 <p>Code for saving vectors</p><br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb3-code.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/rf3-op.PNG"><br>
 Output Vectors<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/nb3-op.PNG"><br>
 <br>
