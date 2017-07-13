@@ -15,8 +15,6 @@ K-means is going to partition the N documents in K disjoint clusters. On the oth
  <br>
 <h5>c.Conduct and compare Different Feature Vectors</h5><br>
 <h6>1)FV1: Data => NLP => TF==> Feature Vector</h6><br>
-<p>Screenshot of code<br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c1.PNG"><br>
 I am saving the tf vectors in a file. you can see the generated file on the left hand side.<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/1c1-code.PNG"><br>
 Screenshots of the output vectors<br>
