@@ -70,7 +70,7 @@ Output Vectors<br>
 Output Vectors<br>
 <img src="nb3-op.PNG"><br>
 <br>
-<h6>1. Decision Trees </h6><br>
+<h6>3. Decision Trees </h6><br>
 <b>FV1=>Decision Trees</b><br>
 <p>Code for saving vectors</p><br>
 <img src="dt1-code.PNG"><br>
