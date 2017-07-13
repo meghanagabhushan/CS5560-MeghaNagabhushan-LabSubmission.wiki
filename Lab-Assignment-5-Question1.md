@@ -45,49 +45,49 @@ Screenshots of the output vectors<br>
 <p>Code for saving vectors</p><br>
 <img src="rf1-code.PNG"><br>
 Output Vectors<br>
-<img src="rf1-output.PNG"><br>
+<img src="rf1-op.PNG"><br>
 <b>FV2=>Random Forest</b><br>
 <p>Code for saving vectors</p><br>
 <img src="rf2-code.PNG"><br>
 Output Vectors<br>
-<img src="rf2-output.PNG"><br>
+<img src="rf2-op.PNG"><br>
 <b>FV3=>Random Forest</b><br>
-<p>Code for saving vectors</p><br>
+<p>Code for saving vectors. Writing a method without NLP-</p><br>
 <img src="rf3-code.PNG"><br>
 Output Vectors<br>
-<img src="rf3-output.PNG"><br>
+<img src="rf3-op.PNG"><br>
 <br>
 <h6>2. Naive Bayes </h6><br>
 <b>FV1=>Naive Bayes</b><br>
-<p>Code for saving vectors</p><br>
-<img src=""><br>
+<p>Code for saving vectors. Writing a method without NLP-</p><br>
+<img src="nb1-code.PNG"><br>
 Output Vectors<br>
-<img src=""><br>
+<img src="nb1-op.PNG"><br>
 <b>FV2=>Naive Bayes</b><br>
-<p>Code for saving vectors</p><br>
-<img src=""><br>
+<p>Code for saving vectors. Writing a method without NLP-</p><br>
+<img src="nb2-code.PNG"><br>
 Output Vectors<br>
-<img src=""><br>
+<img src="nb2-op.PNG"><br>
 <b>FV3=>Naive Bayes</b><br>
 <p>Code for saving vectors</p><br>
-<img src=""><br>
+<img src="nb3-code.PNG"><br>
 Output Vectors<br>
-<img src=""><br>
+<img src="nb3-op.PNG"><br>
 <br>
 <h6>1. Decision Trees </h6><br>
 <b>FV1=>Decision Trees</b><br>
 <p>Code for saving vectors</p><br>
-<img src=""><br>
+<img src="dt1-code.PNG"><br>
 Output Vectors<br>
-<img src=""><br>
+<img src="dt1-op.PNG"><br>
 <b>FV2=>Decision Trees</b><br>
 <p>Code for saving vectors</p><br>
-<img src=""><br>
+<img src="dt2-code.PNG"><br>
 Output Vectors<br>
-<img src=""><br>
+<img src="dt2-op.PNG"><br>
 <b>FV3=>Decision Trees</b><br>
 <p>Code for saving vectors</p><br>
-<img src=""><br>
+<img src="dt3-code.PNG"><br>
 Output Vectors<br>
-<img src=""><br>
+<img src="dt3-op.PNG"><br>
 <br>
