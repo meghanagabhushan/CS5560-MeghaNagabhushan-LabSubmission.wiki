@@ -86,3 +86,14 @@ Output Vectors<br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/dt3-op.PNG"><br>
 <br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/table.PNG"><br>
+<br>
+<h4>Question Answering</h4><br>
+Question parsing <br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/question.PNG">
+I am using the clustering in order to find the similar topics for a particular topic from yahoo question answering set
+<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/parsing.PNG"><br>
+finding related topics<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/parsing2.PNG"><br>
+Results<br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-5/documentation/question-1/answer.PNG"><br>
