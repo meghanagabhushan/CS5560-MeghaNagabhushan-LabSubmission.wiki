@@ -13,3 +13,4 @@
 <img src=""><br>
 <img src=""><br>
 <h5>iii. Under the Ethnicity Class, create at least 3 subclasses and 2 object properties</h5><br>
+<p>I have added American, Hindustani and Latino subclasses
