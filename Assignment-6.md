@@ -4,7 +4,7 @@
 <h3>In-class question</h3><br>
 <h5>i. Create Equivalent Classes for all possible classes</h5><br>
 <p>I have created Equivalent classes for all sub classes in Person and American,Hindustani and Latino sub classes in Ethnicity class. Here are a few screenshots</p><br>
-<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/tree/master/Lab-Assignment-6/documentation/1a.PNG"><br>
+<img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/blob/master/Lab-Assignment-6/documentation/1a.PNG"><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/tree/master/Lab-Assignment-6/documentation/1a1.PNG"><br>
 <img src="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/tree/master/Lab-Assignment-6/documentation/1a2.PNG"><br>
 <h5>ii. Add additional details to the object properties which don’t have domain or range specified</h5><br>
