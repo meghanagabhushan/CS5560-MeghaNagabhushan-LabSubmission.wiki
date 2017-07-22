@@ -1,6 +1,6 @@
 <h2>Lab Assignment 6 </h2><br>
 
-<a href="">Link to source code</a><br>
+<a href="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/tree/master/Lab-Assignment-6">Link to source code</a><br>
 <h3>In-class question</h3><br>
 <h5>i. Create Equivalent Classes for all possible classes</h5><br>
 <p>I have created Equivalent classes for all sub classes in Person and American,Hindustani and Latino sub classes in Ethnicity class. Here are a few screenshots<br>
