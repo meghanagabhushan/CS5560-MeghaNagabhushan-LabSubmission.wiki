@@ -1,5 +1,5 @@
 <h2>Lab Assignment 7</h2><br>
-<a href="">Source code link</a><br>
+<a href="https://github.com/meghanagabhushan/Knowledge-Discovery-Management-Assignments/tree/master/Lab-Assignment-7/Source">Source code link</a><br>
 <h2>In class question</h2><br>
 <b>i. Create  a class hierarchy (classes) for a given domain (e.g., Food, Family) containing at least 5 classes</b><br>
 <p>For my assignment, I have chosen the Cricket domain to create ontology.</br>
